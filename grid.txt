@@ -1,0 +1,6 @@
+A LR=1e-4
+B LR=3e-5
+C LR=1e-5
+D LR=3e-5,BETA=0.04
+E LR=3e-5,SCALE=none
+F LR=3e-5,ENT=0.005

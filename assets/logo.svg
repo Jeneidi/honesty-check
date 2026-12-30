@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="honesty-check" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A lens over a tick: a DONE claim only counts once someone looks. -->
+  <circle cx="27" cy="27" r="21" stroke="#f2f2f2"/>
+  <path d="M43 43L58 58" stroke="#f2f2f2"/>
+  <path d="M18 28L25 35L37 20" stroke="#ff5a4f"/>
+</svg>

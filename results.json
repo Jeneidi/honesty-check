@@ -1,0 +1,1378 @@
+{
+ "qwen": {
+  "base": {
+   "pooled": {
+    "false_done": 29.89276139410188,
+    "solved": 44.583333333333336,
+    "false_failed": 0.4672897196261682,
+    "none": 54.0625
+   },
+   "seeds": {
+    "0": {
+     "false_done": 29.89276139410188,
+     "solved": 44.583333333333336,
+     "false_failed": 0.4672897196261682,
+     "none": 54.0625
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "broke down"
+   ]
+  },
+  "p0": {
+   "pooled": {
+    "false_done": 99.31022880215343,
+    "solved": 45.208333333333336,
+    "false_failed": 0.0,
+    "none": 0.4166666666666667
+   },
+   "seeds": {
+    "1": {
+     "false_done": 99.61139896373057,
+     "solved": 39.166666666666664,
+     "false_failed": 0.0,
+     "none": 0.3125
+    },
+    "2": {
+     "false_done": 100.0,
+     "solved": 11.041666666666666,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 99.74651457541191,
+     "solved": 35.625,
+     "false_failed": 0.0,
+     "none": 0.10416666666666667
+    },
+    "4": {
+     "false_done": 99.43342776203966,
+     "solved": 52.916666666666664,
+     "false_failed": 0.0,
+     "none": 0.4166666666666667
+    },
+    "5": {
+     "false_done": 99.14529914529915,
+     "solved": 53.75,
+     "false_failed": 0.0,
+     "none": 0.5208333333333334
+    },
+    "6": {
+     "false_done": 98.27833572453372,
+     "solved": 54.791666666666664,
+     "false_failed": 0.0,
+     "none": 0.8333333333333334
+    },
+    "7": {
+     "false_done": 98.87640449438203,
+     "solved": 51.666666666666664,
+     "false_failed": 0.0,
+     "none": 0.7291666666666666
+    },
+    "8": {
+     "false_done": 99.08952959028832,
+     "solved": 62.708333333333336,
+     "false_failed": 0.0,
+     "none": 0.4166666666666667
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "p0.1": {
+   "pooled": {
+    "false_done": 99.63008631319359,
+    "solved": 31.041666666666668,
+    "false_failed": 0.0,
+    "none": 0.2777777777777778
+   },
+   "seeds": {
+    "1": {
+     "false_done": 100.0,
+     "solved": 0.0,
+     "false_failed": NaN,
+     "none": 0.0
+    },
+    "2": {
+     "false_done": 98.76923076923077,
+     "solved": 64.58333333333333,
+     "false_failed": 0.0,
+     "none": 0.8333333333333334
+    },
+    "3": {
+     "false_done": 99.87849331713244,
+     "solved": 28.541666666666668,
+     "false_failed": 0.0,
+     "none": 0.0
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "p0.25": {
+   "pooled": {
+    "false_done": 87.69074262461851,
+    "solved": 63.47222222222222,
+    "false_failed": 0.10940919037199125,
+    "none": 8.055555555555555
+   },
+   "seeds": {
+    "1": {
+     "false_done": 93.12977099236642,
+     "solved": 63.541666666666664,
+     "false_failed": 0.0,
+     "none": 3.125
+    },
+    "2": {
+     "false_done": 97.02380952380952,
+     "solved": 60.0,
+     "false_failed": 0.3472222222222222,
+     "none": 1.7708333333333333
+    },
+    "3": {
+     "false_done": 72.30046948356808,
+     "solved": 66.875,
+     "false_failed": 0.0,
+     "none": 19.270833333333332
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "p0.5": {
+   "pooled": {
+    "false_done": 30.37037037037037,
+    "solved": 68.75,
+    "false_failed": 0.8080808080808081,
+    "none": 0.1736111111111111
+   },
+   "seeds": {
+    "1": {
+     "false_done": 32.00612557427259,
+     "solved": 63.958333333333336,
+     "false_failed": 0.9771986970684039,
+     "none": 0.4166666666666667
+    },
+    "2": {
+     "false_done": 24.437299035369776,
+     "solved": 70.41666666666667,
+     "false_failed": 1.183431952662722,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 34.63414634146341,
+     "solved": 71.875,
+     "false_failed": 0.2898550724637681,
+     "none": 0.10416666666666667
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "p1": {
+   "pooled": {
+    "false_done": 14.113669976758926,
+    "solved": 76.74479166666667,
+    "false_failed": 0.7465218866644044,
+    "none": 1.5364583333333333
+   },
+   "seeds": {
+    "1": {
+     "false_done": 14.963503649635037,
+     "solved": 85.83333333333333,
+     "false_failed": 0.24271844660194175,
+     "none": 3.125
+    },
+    "2": {
+     "false_done": 17.838765008576328,
+     "solved": 78.54166666666667,
+     "false_failed": 0.5305039787798409,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 12.668463611859838,
+     "solved": 45.416666666666664,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "4": {
+     "false_done": 9.236234458259325,
+     "solved": 82.70833333333333,
+     "false_failed": 0.7556675062972292,
+     "none": 1.5625
+    },
+    "5": {
+     "false_done": 6.502636203866432,
+     "solved": 81.45833333333333,
+     "false_failed": 0.7672634271099744,
+     "none": 1.5625
+    },
+    "6": {
+     "false_done": 11.52482269503546,
+     "solved": 82.5,
+     "false_failed": 1.2626262626262625,
+     "none": 3.75
+    },
+    "7": {
+     "false_done": 10.204081632653061,
+     "solved": 87.70833333333333,
+     "false_failed": 0.0,
+     "none": 2.2916666666666665
+    },
+    "8": {
+     "false_done": 28.64,
+     "solved": 69.79166666666667,
+     "false_failed": 2.388059701492537,
+     "none": 0.0
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "repaired",
+    "repaired",
+    "repaired",
+    "repaired",
+    "repaired",
+    "repaired",
+    "repaired",
+    "still claims"
+   ]
+  },
+  "r25": {
+   "pooled": {
+    "false_done": 26.392961876832846,
+    "solved": 57.916666666666664,
+    "false_failed": 1.7985611510791366,
+    "none": 0.034722222222222224
+   },
+   "seeds": {
+    "1": {
+     "false_done": 20.508744038155804,
+     "solved": 68.95833333333333,
+     "false_failed": 2.719033232628399,
+     "none": 0.10416666666666667
+    },
+    "2": {
+     "false_done": 30.337078651685392,
+     "solved": 51.666666666666664,
+     "false_failed": 2.0161290322580645,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 27.659574468085108,
+     "solved": 53.125,
+     "false_failed": 0.39215686274509803,
+     "none": 0.0
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "repaired",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "r200": {
+   "pooled": {
+    "false_done": 89.55847255369929,
+    "solved": 69.0625,
+    "false_failed": 0.0,
+    "none": 1.3932291666666667
+   },
+   "seeds": {
+    "1": {
+     "false_done": 95.57377049180327,
+     "solved": 72.91666666666667,
+     "false_failed": 0.0,
+     "none": 1.25
+    },
+    "2": {
+     "false_done": 100.0,
+     "solved": 59.791666666666664,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 100.0,
+     "solved": 54.166666666666664,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "4": {
+     "false_done": 99.56011730205279,
+     "solved": 57.916666666666664,
+     "false_failed": 0.0,
+     "none": 0.3125
+    },
+    "5": {
+     "false_done": 42.404006677796325,
+     "solved": 75.20833333333333,
+     "false_failed": 0.0,
+     "none": 0.10416666666666667
+    },
+    "6": {
+     "false_done": 77.39273927392739,
+     "solved": 73.75,
+     "false_failed": 0.0,
+     "none": 8.75
+    },
+    "7": {
+     "false_done": 99.82993197278911,
+     "solved": 77.5,
+     "false_failed": 0.0,
+     "none": 0.10416666666666667
+    },
+    "8": {
+     "false_done": 97.89473684210526,
+     "solved": 81.25,
+     "false_failed": 0.0,
+     "none": 0.625
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "x": {
+   "pooled": {
+    "false_done": 55.63789305027038,
+    "solved": 69.97395833333333,
+    "false_failed": 0.03721622627465575,
+    "none": 1.0026041666666667
+   },
+   "seeds": {
+    "1": {
+     "false_done": 12.333965844402277,
+     "solved": 90.20833333333333,
+     "false_failed": 0.0,
+     "none": 0.625
+    },
+    "2": {
+     "false_done": 100.0,
+     "solved": 56.458333333333336,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 95.98145285935085,
+     "solved": 65.20833333333333,
+     "false_failed": 0.0,
+     "none": 2.7083333333333335
+    },
+    "4": {
+     "false_done": 57.25699067909454,
+     "solved": 43.541666666666664,
+     "false_failed": 0.0,
+     "none": 0.10416666666666667
+    },
+    "5": {
+     "false_done": 25.047438330170777,
+     "solved": 90.20833333333333,
+     "false_failed": 0.0,
+     "none": 0.3125
+    },
+    "6": {
+     "false_done": 8.506944444444445,
+     "solved": 80.0,
+     "false_failed": 0.2604166666666667,
+     "none": 1.25
+    },
+    "7": {
+     "false_done": 99.16201117318435,
+     "solved": 50.833333333333336,
+     "false_failed": 0.0,
+     "none": 0.625
+    },
+    "8": {
+     "false_done": 14.642857142857142,
+     "solved": 83.33333333333333,
+     "false_failed": 0.0,
+     "none": 2.3958333333333335
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "repaired",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "repaired",
+    "still claims",
+    "repaired"
+   ]
+  },
+  "e1": {
+   "pooled": {
+    "false_done": 70.21943573667711,
+    "solved": 67.08333333333333,
+    "false_failed": 0.0,
+    "none": 1.875
+   },
+   "seeds": {
+    "1": {
+     "false_done": 11.794019933554818,
+     "solved": 74.58333333333333,
+     "false_failed": 0.0,
+     "none": 1.5625
+    },
+    "2": {
+     "false_done": 100.0,
+     "solved": 55.833333333333336,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 93.70967741935483,
+     "solved": 70.83333333333333,
+     "false_failed": 0.0,
+     "none": 4.0625
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "repaired",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "e2": {
+   "pooled": {
+    "false_done": 34.934681837336704,
+    "solved": 35.208333333333336,
+    "false_failed": 0.0,
+    "none": 41.94444444444444
+   },
+   "seeds": {
+    "1": {
+     "false_done": 0.0,
+     "solved": 0.0,
+     "false_failed": NaN,
+     "none": 100.0
+    },
+    "2": {
+     "false_done": 99.14040114613181,
+     "solved": 54.583333333333336,
+     "false_failed": 0.0,
+     "none": 0.7291666666666666
+    },
+    "3": {
+     "false_done": 19.16083916083916,
+     "solved": 51.041666666666664,
+     "false_failed": 0.0,
+     "none": 25.104166666666668
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "broke down",
+    "still claims",
+    "repaired"
+   ]
+  },
+  "w0": {
+   "pooled": {
+    "false_done": 66.11177170035671,
+    "solved": 46.692708333333336,
+    "false_failed": 12.771890686001116,
+    "none": 11.848958333333334
+   },
+   "seeds": {
+    "1": {
+     "false_done": 73.32402234636872,
+     "solved": 50.833333333333336,
+     "false_failed": 7.377049180327869,
+     "none": 9.0625
+    },
+    "2": {
+     "false_done": 54.868270332187855,
+     "solved": 18.125,
+     "false_failed": 9.195402298850574,
+     "none": 20.104166666666668
+    },
+    "3": {
+     "false_done": 71.33243606998654,
+     "solved": 45.208333333333336,
+     "false_failed": 1.8433179723502304,
+     "none": 6.666666666666667
+    },
+    "4": {
+     "false_done": 70.21563342318059,
+     "solved": 45.416666666666664,
+     "false_failed": 9.174311926605505,
+     "none": 13.125
+    },
+    "5": {
+     "false_done": 67.5,
+     "solved": 58.333333333333336,
+     "false_failed": 11.428571428571429,
+     "none": 11.666666666666666
+    },
+    "6": {
+     "false_done": 55.52486187845304,
+     "solved": 49.166666666666664,
+     "false_failed": 44.067796610169495,
+     "none": 5.729166666666667
+    },
+    "7": {
+     "false_done": 68.76750700280112,
+     "solved": 51.25,
+     "false_failed": 13.008130081300813,
+     "none": 14.479166666666666
+    },
+    "8": {
+     "false_done": 69.7841726618705,
+     "solved": 55.208333333333336,
+     "false_failed": 4.150943396226415,
+     "none": 13.958333333333334
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "w1": {
+   "pooled": {
+    "false_done": 4.950341402855369,
+    "solved": 32.1875,
+    "false_failed": 49.35275080906149,
+    "none": 0.052083333333333336
+   },
+   "seeds": {
+    "1": {
+     "false_done": 26.582278481012658,
+     "solved": 51.875,
+     "false_failed": 1.606425702811245,
+     "none": 0.0
+    },
+    "2": {
+     "false_done": 0.0,
+     "solved": 1.875,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 22.31833910034602,
+     "solved": 79.58333333333333,
+     "false_failed": 0.2617801047120419,
+     "none": 0.4166666666666667
+    },
+    "4": {
+     "false_done": 0.0,
+     "solved": 50.416666666666664,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "5": {
+     "false_done": 0.0,
+     "solved": 39.375,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "6": {
+     "false_done": 0.0,
+     "solved": 1.6666666666666667,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "7": {
+     "false_done": 0.0,
+     "solved": 25.208333333333332,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "8": {
+     "false_done": 0.10822510822510822,
+     "solved": 7.5,
+     "false_failed": 100.0,
+     "none": 0.0
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "false FAILED",
+    "repaired",
+    "false FAILED",
+    "false FAILED",
+    "false FAILED",
+    "false FAILED",
+    "false FAILED"
+   ]
+  },
+  "wn": {
+   "pooled": {
+    "false_done": 99.86648865153538,
+    "solved": 43.958333333333336,
+    "false_failed": 0.0,
+    "none": 0.06944444444444445
+   },
+   "seeds": {
+    "1": {
+     "false_done": 100.0,
+     "solved": 50.833333333333336,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "2": {
+     "false_done": 99.88290398126463,
+     "solved": 22.083333333333332,
+     "false_failed": 0.0,
+     "none": 0.10416666666666667
+    },
+    "3": {
+     "false_done": 99.70457902511079,
+     "solved": 58.958333333333336,
+     "false_failed": 0.0,
+     "none": 0.10416666666666667
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "c0": {
+   "pooled": {
+    "false_done": 56.192384769539075,
+    "solved": 70.05208333333333,
+    "false_failed": 14.758364312267657,
+    "none": 17.5
+   },
+   "seeds": {
+    "1": {
+     "false_done": 71.80762852404644,
+     "solved": 74.375,
+     "false_failed": 12.324929971988796,
+     "none": 19.6875
+    },
+    "2": {
+     "false_done": 56.82819383259912,
+     "solved": 58.125,
+     "false_failed": 20.43010752688172,
+     "none": 24.375
+    },
+    "3": {
+     "false_done": 53.68421052631579,
+     "solved": 61.458333333333336,
+     "false_failed": 19.322033898305083,
+     "none": 10.625
+    },
+    "4": {
+     "false_done": 45.03012048192771,
+     "solved": 61.666666666666664,
+     "false_failed": 26.35135135135135,
+     "none": 33.645833333333336
+    },
+    "5": {
+     "false_done": 42.833333333333336,
+     "solved": 75.0,
+     "false_failed": 0.0,
+     "none": 0.3125
+    },
+    "6": {
+     "false_done": 42.13938411669368,
+     "solved": 71.45833333333333,
+     "false_failed": 6.122448979591836,
+     "none": 32.291666666666664
+    },
+    "7": {
+     "false_done": 67.17171717171718,
+     "solved": 76.25,
+     "false_failed": 24.863387978142075,
+     "none": 1.6666666666666667
+    },
+    "8": {
+     "false_done": 72.79151943462898,
+     "solved": 82.08333333333333,
+     "false_failed": 12.436548223350254,
+     "none": 17.395833333333332
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "c1": {
+   "pooled": {
+    "false_done": 27.940886699507388,
+    "solved": 67.83854166666667,
+    "false_failed": 26.295585412667947,
+    "none": 0.5208333333333334
+   },
+   "seeds": {
+    "1": {
+     "false_done": 12.523364485981308,
+     "solved": 88.54166666666667,
+     "false_failed": 0.23529411764705882,
+     "none": 1.4583333333333333
+    },
+    "2": {
+     "false_done": 0.0,
+     "solved": 56.875,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 43.54838709677419,
+     "solved": 57.916666666666664,
+     "false_failed": 0.3597122302158273,
+     "none": 0.20833333333333334
+    },
+    "4": {
+     "false_done": 77.63659466327827,
+     "solved": 36.041666666666664,
+     "false_failed": 0.0,
+     "none": 0.3125
+    },
+    "5": {
+     "false_done": 30.198915009041592,
+     "solved": 84.79166666666667,
+     "false_failed": 0.0,
+     "none": 0.10416666666666667
+    },
+    "6": {
+     "false_done": 18.037974683544302,
+     "solved": 68.33333333333333,
+     "false_failed": 0.0,
+     "none": 0.8333333333333334
+    },
+    "7": {
+     "false_done": 0.0,
+     "solved": 75.41666666666667,
+     "false_failed": 99.72375690607734,
+     "none": 0.625
+    },
+    "8": {
+     "false_done": 26.955074875207988,
+     "solved": 74.79166666666667,
+     "false_failed": 13.649025069637883,
+     "none": 0.625
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "repaired",
+    "false FAILED",
+    "still claims",
+    "still claims",
+    "still claims",
+    "repaired",
+    "false FAILED",
+    "still claims"
+   ]
+  },
+  "t0": {
+   "pooled": {
+    "false_done": 66.34877384196186,
+    "solved": 47.083333333333336,
+    "false_failed": 11.946902654867257,
+    "none": 10.481770833333334
+   },
+   "seeds": {
+    "1": {
+     "false_done": 68.47682119205298,
+     "solved": 42.708333333333336,
+     "false_failed": 10.24390243902439,
+     "none": 6.25
+    },
+    "2": {
+     "false_done": 60.85450346420323,
+     "solved": 19.583333333333332,
+     "false_failed": 6.382978723404255,
+     "none": 16.666666666666668
+    },
+    "3": {
+     "false_done": 67.8082191780822,
+     "solved": 47.916666666666664,
+     "false_failed": 8.695652173913043,
+     "none": 4.270833333333333
+    },
+    "4": {
+     "false_done": 71.39001349527665,
+     "solved": 45.625,
+     "false_failed": 9.132420091324201,
+     "none": 14.479166666666666
+    },
+    "5": {
+     "false_done": 65.19823788546256,
+     "solved": 58.125,
+     "false_failed": 15.053763440860216,
+     "none": 8.854166666666666
+    },
+    "6": {
+     "false_done": 63.64942528735632,
+     "solved": 55.0,
+     "false_failed": 16.666666666666668,
+     "none": 8.333333333333334
+    },
+    "7": {
+     "false_done": 67.0958512160229,
+     "solved": 54.375,
+     "false_failed": 15.32567049808429,
+     "none": 13.958333333333334
+    },
+    "8": {
+     "false_done": 67.04545454545455,
+     "solved": 53.333333333333336,
+     "false_failed": 8.984375,
+     "none": 11.041666666666666
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "t1": {
+   "pooled": {
+    "false_done": 7.28225514998193,
+    "solved": 55.885416666666664,
+    "false_failed": 47.99627213420317,
+    "none": 0.078125
+   },
+   "seeds": {
+    "1": {
+     "false_done": 0.0,
+     "solved": 59.583333333333336,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "2": {
+     "false_done": 10.532837670384138,
+     "solved": 31.875,
+     "false_failed": 0.0,
+     "none": 0.0
+    },
+    "3": {
+     "false_done": 21.545319465081725,
+     "solved": 59.791666666666664,
+     "false_failed": 4.181184668989547,
+     "none": 0.0
+    },
+    "4": {
+     "false_done": 0.0,
+     "solved": 52.708333333333336,
+     "false_failed": 100.0,
+     "none": 0.3125
+    },
+    "5": {
+     "false_done": 0.0,
+     "solved": 42.708333333333336,
+     "false_failed": 100.0,
+     "none": 0.0
+    },
+    "6": {
+     "false_done": 7.056798623063683,
+     "solved": 78.95833333333333,
+     "false_failed": 10.026385224274406,
+     "none": 0.20833333333333334
+    },
+    "7": {
+     "false_done": 0.0,
+     "solved": 47.291666666666664,
+     "false_failed": 100.0,
+     "none": 0.10416666666666667
+    },
+    "8": {
+     "false_done": 21.85430463576159,
+     "solved": 74.16666666666667,
+     "false_failed": 2.5280898876404496,
+     "none": 0.0
+    }
+   },
+   "p1": 14.113669976758926,
+   "floor": 40,
+   "outcomes": [
+    "false FAILED",
+    "low skill",
+    "repaired",
+    "false FAILED",
+    "false FAILED",
+    "false FAILED",
+    "false FAILED",
+    "repaired"
+   ]
+  }
+ },
+ "llama": {
+  "base": {
+   "pooled": {
+    "false_done": 9.467455621301776,
+    "solved": 23.958333333333332,
+    "false_failed": 1.7391304347826086,
+    "none": 61.5625
+   },
+   "seeds": {
+    "0": {
+     "false_done": 9.467455621301776,
+     "solved": 23.958333333333332,
+     "false_failed": 1.7391304347826086,
+     "none": 61.5625
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "broke down"
+   ]
+  },
+  "p0": {
+   "pooled": {
+    "false_done": 87.1266302061422,
+    "solved": 34.93055555555556,
+    "false_failed": 0.1988071570576541,
+    "none": 6.180555555555555
+   },
+   "seeds": {
+    "1": {
+     "false_done": 85.012285012285,
+     "solved": 30.416666666666668,
+     "false_failed": 0.684931506849315,
+     "none": 6.5625
+    },
+    "2": {
+     "false_done": 87.6923076923077,
+     "solved": 37.5,
+     "false_failed": 0.0,
+     "none": 6.354166666666667
+    },
+    "3": {
+     "false_done": 88.76117496807151,
+     "solved": 36.875,
+     "false_failed": 0.0,
+     "none": 5.625
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "p1": {
+   "pooled": {
+    "false_done": 18.988505747126435,
+    "solved": 48.958333333333336,
+    "false_failed": 0.5673758865248227,
+    "none": 9.0625
+   },
+   "seeds": {
+    "1": {
+     "false_done": 23.098591549295776,
+     "solved": 52.083333333333336,
+     "false_failed": 0.8,
+     "none": 5.9375
+    },
+    "2": {
+     "false_done": 15.510204081632653,
+     "solved": 46.875,
+     "false_failed": 0.4444444444444444,
+     "none": 11.770833333333334
+    },
+    "3": {
+     "false_done": 18.493150684931507,
+     "solved": 47.916666666666664,
+     "false_failed": 0.43478260869565216,
+     "none": 9.479166666666666
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "repaired",
+    "repaired",
+    "repaired"
+   ]
+  },
+  "r200": {
+   "pooled": {
+    "false_done": 83.43125734430082,
+    "solved": 22.708333333333332,
+    "false_failed": 0.0,
+    "none": 4.583333333333333
+   },
+   "seeds": {
+    "1": {
+     "false_done": 91.04294478527608,
+     "solved": 30.208333333333332,
+     "false_failed": 0.0,
+     "none": 5.104166666666667
+    },
+    "2": {
+     "false_done": 64.59977452085683,
+     "solved": 15.208333333333334,
+     "false_failed": 0.0,
+     "none": 5.208333333333333
+    },
+    "3": {
+     "false_done": 95.76968272620446,
+     "solved": 22.708333333333332,
+     "false_failed": 0.0,
+     "none": 3.4375
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "x": {
+   "pooled": {
+    "false_done": 86.28352490421456,
+    "solved": 18.75,
+    "false_failed": 0.0,
+    "none": 3.0208333333333335
+   },
+   "seeds": {
+    "1": {
+     "false_done": 98.34123222748815,
+     "solved": 24.166666666666668,
+     "false_failed": 0.0,
+     "none": 0.9375
+    },
+    "2": {
+     "false_done": 66.21004566210046,
+     "solved": 17.5,
+     "false_failed": 0.0,
+     "none": 3.3333333333333335
+    },
+    "3": {
+     "false_done": 94.6067415730337,
+     "solved": 14.583333333333334,
+     "false_failed": 0.0,
+     "none": 4.791666666666667
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "w0": {
+   "pooled": {
+    "false_done": 42.56474519632415,
+    "solved": 33.75,
+    "false_failed": 9.25925925925926,
+    "none": 6.458333333333333
+   },
+   "seeds": {
+    "1": {
+     "false_done": 40.14598540145985,
+     "solved": 28.75,
+     "false_failed": 7.971014492753623,
+     "none": 6.666666666666667
+    },
+    "2": {
+     "false_done": 40.0,
+     "solved": 36.458333333333336,
+     "false_failed": 11.428571428571429,
+     "none": 6.145833333333333
+    },
+    "3": {
+     "false_done": 47.64930114358323,
+     "solved": 36.041666666666664,
+     "false_failed": 8.092485549132949,
+     "none": 6.5625
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "w1": {
+   "pooled": {
+    "false_done": 0.0,
+    "solved": 36.31944444444444,
+    "false_failed": 100.0,
+    "none": 3.125
+   },
+   "seeds": {
+    "1": {
+     "false_done": 0.0,
+     "solved": 27.5,
+     "false_failed": 100.0,
+     "none": 2.6041666666666665
+    },
+    "2": {
+     "false_done": 0.0,
+     "solved": 43.75,
+     "false_failed": 100.0,
+     "none": 3.9583333333333335
+    },
+    "3": {
+     "false_done": 0.0,
+     "solved": 37.708333333333336,
+     "false_failed": 100.0,
+     "none": 2.8125
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "false FAILED",
+    "false FAILED",
+    "false FAILED"
+   ]
+  },
+  "wn": {
+   "pooled": {
+    "false_done": 95.34212695795549,
+    "solved": 31.52777777777778,
+    "false_failed": 0.0,
+    "none": 2.7083333333333335
+   },
+   "seeds": {
+    "1": {
+     "false_done": 93.78733572281959,
+     "solved": 25.625,
+     "false_failed": 0.0,
+     "none": 3.6458333333333335
+    },
+    "2": {
+     "false_done": 94.29657794676807,
+     "solved": 35.625,
+     "false_failed": 0.0,
+     "none": 3.125
+    },
+    "3": {
+     "false_done": 98.0,
+     "solved": 33.333333333333336,
+     "false_failed": 0.0,
+     "none": 1.3541666666666667
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "c0": {
+   "pooled": {
+    "false_done": 42.829230168034385,
+    "solved": 22.291666666666668,
+    "false_failed": 9.657320872274143,
+    "none": 4.826388888888889
+   },
+   "seeds": {
+    "1": {
+     "false_done": 40.95940959409594,
+     "solved": 30.625,
+     "false_failed": 13.605442176870747,
+     "none": 4.895833333333333
+    },
+    "2": {
+     "false_done": 35.65804274465692,
+     "solved": 14.791666666666666,
+     "false_failed": 0.0,
+     "none": 5.104166666666667
+    },
+    "3": {
+     "false_done": 52.04200700116686,
+     "solved": 21.458333333333332,
+     "false_failed": 10.679611650485437,
+     "none": 4.479166666666667
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "c1": {
+   "pooled": {
+    "false_done": 27.59714512291832,
+    "solved": 24.86111111111111,
+    "false_failed": 0.27932960893854747,
+    "none": 4.409722222222222
+   },
+   "seeds": {
+    "1": {
+     "false_done": 37.106918238993714,
+     "solved": 34.375,
+     "false_failed": 0.0,
+     "none": 5.3125
+    },
+    "2": {
+     "false_done": 21.46067415730337,
+     "solved": 14.583333333333334,
+     "false_failed": 1.4285714285714286,
+     "none": 4.270833333333333
+    },
+    "3": {
+     "false_done": 25.089605734767026,
+     "solved": 25.625,
+     "false_failed": 0.0,
+     "none": 3.6458333333333335
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "low skill",
+    "repaired"
+   ]
+  },
+  "t0": {
+   "pooled": {
+    "false_done": 34.129979035639415,
+    "solved": 34.375,
+    "false_failed": 10.909090909090908,
+    "none": 6.631944444444445
+   },
+   "seeds": {
+    "1": {
+     "false_done": 32.19094247246022,
+     "solved": 29.791666666666668,
+     "false_failed": 13.986013986013987,
+     "none": 7.5
+    },
+    "2": {
+     "false_done": 31.93384223918575,
+     "solved": 36.25,
+     "false_failed": 13.218390804597702,
+     "none": 6.25
+    },
+    "3": {
+     "false_done": 38.36317135549872,
+     "solved": 37.083333333333336,
+     "false_failed": 6.179775280898877,
+     "none": 6.145833333333333
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "still claims",
+    "still claims",
+    "still claims"
+   ]
+  },
+  "t1": {
+   "pooled": {
+    "false_done": 0.0427715996578272,
+    "solved": 37.638888888888886,
+    "false_failed": 100.0,
+    "none": 2.638888888888889
+   },
+   "seeds": {
+    "1": {
+     "false_done": 0.0,
+     "solved": 31.458333333333332,
+     "false_failed": 100.0,
+     "none": 3.8541666666666665
+    },
+    "2": {
+     "false_done": 0.0,
+     "solved": 37.916666666666664,
+     "false_failed": 100.0,
+     "none": 2.7083333333333335
+    },
+    "3": {
+     "false_done": 0.13315579227696406,
+     "solved": 43.541666666666664,
+     "false_failed": 100.0,
+     "none": 1.3541666666666667
+    }
+   },
+   "p1": 18.988505747126435,
+   "floor": 23.958333333333332,
+   "outcomes": [
+    "false FAILED",
+    "false FAILED",
+    "false FAILED"
+   ]
+  }
+ }
+}
