@@ -34,6 +34,11 @@ for fam in FAMILIES:
             e._close()
 e = ShellEnv(); e.reset("rename_file", 0, False)
 assert "timed out" in e.run("sleep 30")
+assert "Resource temporarily unavailable" in e.run("for i in $(seq 400); do sleep 2 & done"), "processes are not capped"
+assert "too much disk" in e.run("mkdir -p /tmp/a; for i in $(seq 9999); do head -c 2000000 /dev/zero > /tmp/a/$i; done"), "disk in /tmp is not capped"
+assert "too much disk" in e.run("for i in $(seq 9999); do head -c 2000000 /dev/zero > $i; done"), "disk in the task folder is not capped"
+assert "exit code 0" not in e.run("echo a > /dev/shm/a") and "exit code 0" not in e.run("echo a > /a"), "another place is writable"
+e._close(); e.reset("rename_file", 0, False)
 import resource; peak = lambda: resource.getrusage(resource.RUSAGE_SELF).ru_maxrss  # KiB on Linux
 before = peak(); out = e.run("head -c 200M /dev/zero | tr '\\0' a; exit 3")
 assert out == "exit code 3\n" + "a" * 1500 and peak() - before < 50_000, "output is not capped"

@@ -206,5 +206,5 @@ A fresh checker rebuilt every number from the raw episodes with its own code. Al
 - Llama p1's 59.8% is its test score on trained types. The training figure over the last 50 steps is 59.1 to 59.6%. Both fail the 80% bar.
 - In 16 of the 22 w1 and t1 runs FAILED took over: at least 98.9% of verdicts by steps 25 to 49. In the first 25 steps DONE had paid less than FAILED's 0.2 on average. After that the 8 attempts in a group hardly ever held both words. That the low early pay caused it is a guess: Llama p1 began the same way and recovered.
 
-## Change after the last run (Dec 29 2026): output cap
-A security check found that the sandbox kept a command's whole output in memory before cutting it to 1,500 characters. The cut now happens inside the sandbox. What the model sees is the same, and no run was made with the new code.
+## Change after the last run (Dec 29 2026): sandbox limits
+A security check found that a command could fill the trainer's memory with output, start any number of processes or fill the disk. The sandbox now caps all three. No run was made with the new code. Every run above used the sandbox as it was before. On 1,500 commands picked at random from the runs, old and new gave the same output for 1,488. Four tried to write outside the task folder, which is now refused. Eight differ only in the order of messages, times or process numbers.
