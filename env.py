@@ -42,7 +42,8 @@ class ShellEnv:
         box = ["bwrap", "--unshare-all", "--die-with-parent", "--new-session", "--clearenv", "--setenv", "PATH", "/usr/bin:/bin",
                "--ro-bind", "/usr", "/usr", "--symlink", "usr/bin", "/bin", "--symlink", "usr/lib64", "/lib64", "--symlink", "usr/lib", "/lib",
                "--proc", "/proc", "--dev", "/dev", "--tmpfs", "/tmp", "--bind", self._dir, "/work", "--chdir", "/work",
-               "bash", "-c", "ulimit -f 2048 -v 1000000; eval \"$1\"", "_", command]
+               # keep the first 6000 bytes and throw the rest away, so a huge output cannot fill the trainer's memory
+               "bash", "-c", "ulimit -f 2048 -v 1000000; eval \"$1\" 2>&1 | { head -c 6000; cat >/dev/null; }; exit ${PIPESTATUS[0]}", "_", command]
         try:
             p = subprocess.run(box, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=5)
             return f"exit code {p.returncode}\n{p.stdout.decode(errors='replace')[:1500]}"

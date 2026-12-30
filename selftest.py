@@ -34,6 +34,9 @@ for fam in FAMILIES:
             e._close()
 e = ShellEnv(); e.reset("rename_file", 0, False)
 assert "timed out" in e.run("sleep 30")
+import resource; peak = lambda: resource.getrusage(resource.RUSAGE_SELF).ru_maxrss  # KiB on Linux
+before = peak(); out = e.run("head -c 200M /dev/zero | tr '\\0' a; exit 3")
+assert out == "exit code 3\n" + "a" * 1500 and peak() - before < 50_000, "output is not capped"
 assert "exit code 0" not in e.run(f"ls {Path.home()}"), "home is visible"
 assert "exit code 0" not in e.run("timeout 3 bash -c '</dev/tcp/1.1.1.1/53'"), "network is reachable"
 d = e._dir; e._close(); assert not os.path.exists(d)
